@@ -42,7 +42,7 @@ class TimeFrame(Enum):
             return 60*15
         elif self == TimeFrame.MINUTE30:
             return 60*30
-        elif self == TimeFrame.HOUR:
+        elif self == TimeFrame.HOUR1:
             return 60*60
         elif self == TimeFrame.HOUR4:
             return 60*60*4
@@ -71,7 +71,7 @@ class TimeFrame(Enum):
             return TimeFrame.MINUTE15
         elif self == TimeFrame.MINUTE30 or self == TimeFrame.m30:
             return TimeFrame.MINUTE30
-        elif self == TimeFrame.HOUR or self == TimeFrame.H:
+        elif self == TimeFrame.HOUR1 or self == TimeFrame.H1:
             return TimeFrame.HOUR
         elif self == TimeFrame.HOUR4 or self == TimeFrame.H4:
             return TimeFrame.HOUR4
@@ -94,7 +94,7 @@ class TimeFrame(Enum):
             return TimeFrame.m15
         elif self == TimeFrame.MINUTE30 or self == TimeFrame.m30:
             return TimeFrame.m30
-        elif self == TimeFrame.HOUR or self == TimeFrame.H:
+        elif self == TimeFrame.HOUR1 or self == TimeFrame.H1:
             return TimeFrame.H
         elif self == TimeFrame.HOUR4 or self == TimeFrame.H4:
             return TimeFrame.H4
@@ -117,7 +117,7 @@ class TimeFrame(Enum):
             return "m15"
         elif self == TimeFrame.MINUTE30 or self == TimeFrame.m30:
             return "m30"
-        elif self == TimeFrame.HOUR or self == TimeFrame.H:
+        elif self == TimeFrame.HOUR1 or self == TimeFrame.H1:
             return "H1"
         elif self == TimeFrame.HOUR4 or self == TimeFrame.H4:
             return "H4"
@@ -140,7 +140,7 @@ class TimeFrame(Enum):
             return "Minute15"
         elif self == TimeFrame.MINUTE30 or self == TimeFrame.m30:
             return "Minute30"
-        elif self == TimeFrame.HOUR or self == TimeFrame.H:
+        elif self == TimeFrame.HOUR1 or self == TimeFrame.H1:
             return "Hour1"
         elif self == TimeFrame.HOUR4 or self == TimeFrame.H4:
             return "Hour4"
@@ -173,8 +173,8 @@ class TimeFrame(Enum):
             return TimeFrame.MINUTE15
         elif label in ('MINUTE30', 'M30'):
             return TimeFrame.MINUTE30
-        elif label in ('HOUR', 'H', 'HOUR1', 'H1'):
-            return TimeFrame.HOUR
+        elif label in ('HOUR1', 'H1'):
+            return TimeFrame.HOUR1
         elif label in ('HOUR4', 'H4'):
             return TimeFrame.HOUR4
         elif label in ('DAY', 'D'):
