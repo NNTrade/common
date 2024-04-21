@@ -9,7 +9,7 @@ class TimeFrame(Enum):
     MINUTE10 = 4
     MINUTE15 = 5
     MINUTE30 = 6
-    HOUR = 7
+    HOUR1 = 7
     HOUR4 = 8
     DAY = 9
     WEEK = 10
@@ -20,7 +20,7 @@ class TimeFrame(Enum):
     m10 = 4
     m15 = 5
     m30 = 6
-    H = 7
+    H1 = 7
     H4 = 8
     D = 9
     W = 10
